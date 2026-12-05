@@ -26,7 +26,7 @@ jobs:
 
       # SHA-pinned deliberately: this job holds write access to the default
       # branch, so a floating @main ref here would be a supply-chain hole.
-      - uses: kdheepak/panvimdoc@4c8eaecb80058694171627629c6ff59bcf41472d # v6.0.0
+      - uses: kdheepak/panvimdoc@8f3516748b91816e5985032f008c993fa7264f88 # v6.2.0
         with:
           vimdoc: tamagotchi
           treesitter: true
